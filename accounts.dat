@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0" description="Fix for KB5070186" displayName="default" company="Microsoft Corporation" copyright="Microsoft Corporation" supportInformation="https://support.microsoft.com/help/5070186" creationTimeStamp="2025-10-23T23:33:07Z" lastUpdateTimeStamp="2025-10-23T23:33:07Z">
+  <assemblyIdentity name="Language-346E6000C8340748903BA7D9FB84509A81C50F4377ED9E6BB232385664CA3546" version="10.0.26100.7149" processorArchitecture="amd64" language="pt-BR" publicKeyToken="31bf385
